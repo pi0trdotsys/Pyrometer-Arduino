@@ -57,4 +57,4 @@ During the course of the project, we decided to design a custom PCB using KiCad 
 Stable / low activity
 
 ## License
-MIT — see [LICENSE](LICENSE)
+MIT - see [LICENSE](LICENSE)
