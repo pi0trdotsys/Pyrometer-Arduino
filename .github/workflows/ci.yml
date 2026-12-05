@@ -27,7 +27,7 @@ jobs:
         run: |
           arduino-cli core update-index
           arduino-cli core install arduino:avr
-          arduino-cli lib install "Adafruit MLX90614 Library" "LiquidCrystal I2C"
+          arduino-cli lib install "Adafruit MLX90614 Library" "LiquidCrystal I2C" LiquidCrystal
       - name: Compile
         run: |
           for s in final_version test/mlx_test test/pyrometer; do
